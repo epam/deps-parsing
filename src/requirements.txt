@@ -30,7 +30,7 @@ chardet==5.2.0
 charset-normalizer==3.4.3
 click==8.2.1
 confluent-kafka==2.6.1
-cryptography==45.0.7
+cryptography==46.0.7
 dependency-injector==4.48.1
 deps-asb==1.0.2
 deps-document-layout==1.0.0
