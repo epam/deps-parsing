@@ -60,7 +60,7 @@ grpcio==1.74.0
 grpcio-status==1.74.0
 h11==0.16.0
 httplib2==0.30.0
-idna==3.10
+idna==3.15
 importlib_metadata==8.7.0
 isodate==0.7.2
 jmespath==1.0.1
